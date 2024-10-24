@@ -1,6 +1,6 @@
 # EasyRent - Car Rental Platform
 
-##### Programsko inženjerstvo ak.god 2024./2025.
+### Programsko inženjerstvo ak.god 2024./2025.
 
 ##### Grupa: <G16.2>
 
