@@ -1,14 +1,18 @@
-| Rev. | Opis promjene/dodatka | Autori  | Datum      |
-| ---- |:--------------------- |:------- |:---------- |
-|  0.1 | Napravljen predložak  |Ime člana| 30.10.2023 |
-|  0.2 |                       |         |            |
-|      |                       |         |            |
+## Upute za korištenje dnevnika promjena
 
+- Svaka promjena projekta/dokumentacije treba biti zabilježena u tablici.
+- **Rev.**: Unesite verziju promjene (npr. 0.1, 0.2).
+- **Opis promjene/dodatka**: Kratko opišite što je promijenjeno.
+- **Autori**: Unesite imena članova tima koji su radili na toj promjeni.
+- **Datum**: Unesite datum kada je promjena napravljena.
+- **Status**: Označite status promjene (npr. "Završeno", "U tijeku", "Odobreno").
 
-* ovo treba biti vidljivo u samoj dinamici promjena repozitorija
+| Rev. | Opis promjene/dodatka | Autori     | Datum       | Status   |
+| ---- | :-------------------- | :--------- | :---------- | :------- |
+| 0.1  | Napravljen predložak  | Fran Galić | 24.10.2024. | Završeno |
+| 0.2  |                       |            |             |          |
+|      |                       |            |             |          |
 
-> Evidencija promjena sadrži popis promjena izvršenih tijekom cijelo životnog trajanja predmeta evidencije (dokumentacije, projekta i sl.). Osnova svrha je praćenja napretka svake promjene na temelju njezina preispitivanja, odobrenja (ili odbijanja), provedbe, kao i zaključenja. Štoviše, dobar dnevnik promjena sadrži i datum promjene i njegov utjecaj na projekt u smislu rizika, vremena i troškova. Sve te promjene prenose se dionicima.  Štoviše, odbačene promjene također su uključene u povijest promjena.
->
-> Zašto? Olakšano praćenje ključnim dionicima. 
->
-> 
+- Evidencija promjena sadrži popis promjena izvršenih tijekom cijelo životnog trajanja predmeta evidencije (dokumentacije, projekta i sl.). Osnova svrha je praćenje napretka svake promjene na temelju njezina preispitivanja, odobrenja (ili odbijanja), provedbe, kao i zaključenja. Štoviše, dobar dnevnik promjena sadrži i datum promjene i njegov utjecaj na projekt u smislu rizika, vremena i troškova. Sve te promjene prenose se dionicima. Štoviše, odbačene promjene također su uključene u povijest promjena.
+
+**Napomena**: Dnevnik promjena treba redovito ažurirati i biti vidljiv svim dionicima kako bi se pratila dinamika promjena repozitorija.

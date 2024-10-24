@@ -1,19 +1,17 @@
-Welcome to the EasyRent wiki!
+# EasyRent - Car Rental Platform
 
-> Dobrodošli na Programsko-inzenjerstvo wiki!
->
-> U nastavku se nalazi predložak dokumentacije pisane u Wiki.
->
-> Izmijenite predložak tako da odgovara vašim zadacima.
+## Programsko inženjerstvo ak.god 2024./2025.
 
-# Programsko inženjerstvo ak.god 2023./2024
-
-# Naziv projekta
-
-##### Grupa: <G07.1>
+##### Grupa: <G16.2>
 
 ##### Tim:
 
-> kao na Readme.md
+- Fran Galić
+- Jakov Biloglav
+- Karlo Brzak
+- Ivan Dujmić
+- Ivan Džanija
+- Vilim Hrupelj
+- Matija Kukić
 
 ##### Nastavnik: Vlado Sruk
