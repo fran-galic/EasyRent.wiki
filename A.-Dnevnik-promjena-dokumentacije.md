@@ -7,11 +7,11 @@
 - **Datum**: Unesite datum kada je promjena napravljena.
 - **Status**: Označite status promjene (npr. "Završeno", "U tijeku", "Odobreno").
 
-| Rev. | Opis promjene/dodatka | Autori     | Datum       | Status   |
-| ---- | :-------------------- | :--------- | :---------- | :------- |
-| 0.1  | Napravljen predložak  | Fran Galić | 24.10.2024. | Završeno |
-| 0.2  |                       |            |             |          |
-|      |                       |            |             |          |
+| Rev. | Opis promjene/dodatka         |  Autori      | Datum       | Status    |
+| ---- | :---------------------------- | :---------   | :---------- | :-------  |
+| 0.1  | Napravljen predložak          | Fran Galić   | 24.10.2024. | Završeno  |
+| 0.2  | Dodavanje zahtjeva i obrazaca | Matija Kukic | 31.10.2024. | Nedovrseno|
+|      |                               |              |             |           |
 
 - Evidencija promjena sadrži popis promjena izvršenih tijekom cijelo životnog trajanja predmeta evidencije (dokumentacije, projekta i sl.). Osnova svrha je praćenje napretka svake promjene na temelju njezina preispitivanja, odobrenja (ili odbijanja), provedbe, kao i zaključenja. Štoviše, dobar dnevnik promjena sadrži i datum promjene i njegov utjecaj na projekt u smislu rizika, vremena i troškova. Sve te promjene prenose se dionicima. Štoviše, odbačene promjene također su uključene u povijest promjena.
 
