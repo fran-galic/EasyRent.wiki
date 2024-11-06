@@ -10,9 +10,10 @@
 | Rev. | Opis promjene/dodatka                                | Autori       | Datum       | Status     |
 | ---- | :--------------------------------------------------- | :----------- | :---------- | :--------- |
 | 0.1  | Napravljen predložak                                 | Fran Galić   | 24.10.2024. | Završeno   |
-| 0.2  | Dodavanje zahtjeva i obrazaca                        | Matija Kukic | 31.10.2024. | Nedovrseno |
+| 0.2  | Dodavanje zahtjeva i obrazaca                        | Matija Kukić | 31.10.2024. | Nedovrseno |
 | 0.4  | Dodana aktivnost 2. sastanka i git workflow projekta | Fran Galić   | 11.1.2024.  | Završeno   |
 | 0.5  | Dodani inicijalni dijagrami obrazaca uporabe i sekvencijski dijagrami | Karlo Brzak   | 4.11.2024.  | Završeno   |
+| 0.6  | Promjena strukture dokumentacije zahtjeva | Matija Kukić   | 6.11.2024.  | U tijeku   |
 
 - Evidencija promjena sadrži popis promjena izvršenih tijekom cijelo životnog trajanja predmeta evidencije (dokumentacije, projekta i sl.). Osnova svrha je praćenje napretka svake promjene na temelju njezina preispitivanja, odobrenja (ili odbijanja), provedbe, kao i zaključenja. Štoviše, dobar dnevnik promjena sadrži i datum promjene i njegov utjecaj na projekt u smislu rizika, vremena i troškova. Sve te promjene prenose se dionicima. Štoviše, odbačene promjene također su uključene u povijest promjena.
 
