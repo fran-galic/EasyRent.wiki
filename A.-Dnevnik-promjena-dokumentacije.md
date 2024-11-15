@@ -17,6 +17,7 @@
 | 0.7  | Promjena strukture dokumentacije zahtjeva                             | Matija Kukić | 13.11.2024. | Završeno   |
 | 0.8  | Dodana aktivnost 2. i 3. sastanka                                     | Galić Fran   | 14.11.2024. | Završeno   |
 | 0.9  | Dodan dijagram razreda, popravljeni sekvencijski dijagrami            | Karlo Brzak  | 15.11.2024. | Završeno   |
+| 0.10  | Dokumentacija zahtjeva završena.                             | Matija Kukić | 15.11.2024. | Završeno   |
 
 - Evidencija promjena sadrži popis promjena izvršenih tijekom cijelo životnog trajanja predmeta evidencije (dokumentacije, projekta i sl.). Osnova svrha je praćenje napretka svake promjene na temelju njezina preispitivanja, odobrenja (ili odbijanja), provedbe, kao i zaključenja. Štoviše, dobar dnevnik promjena sadrži i datum promjene i njegov utjecaj na projekt u smislu rizika, vremena i troškova. Sve te promjene prenose se dionicima. Štoviše, odbačene promjene također su uključene u povijest promjena.
 
