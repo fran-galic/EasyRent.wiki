@@ -284,7 +284,7 @@ _**Kontinuirano osvježavanje**_
 
 | Aktivnost                        | Fran Galić | Jakov Biloglav | Karlo Brzak | Ivan Dujmić | Ivan Džanija | Vilim Hrupelj | Matija Kukić |
 | -------------------------------- | :--------: | :------------: | :---------: | :---------: | :----------: | :-----------: | :----------: |
-| Upravljanje projektom            |     20     |                |             |             |              |               |              |
+| Upravljanje projektom            |     20     |                |             |      3      |              |               |              |
 | Opis projektnog zadatka          |     4      |                |             |             |              |               |      5       |
 | Funkcionalni zahtjevi            |     2      |                |             |             |              |               |      8       |
 | Opis pojedinih obrazaca          |            |                |     0.5     |             |              |               |      10      |
@@ -296,20 +296,20 @@ _**Kontinuirano osvježavanje**_
 | Dijagram razreda                 |            |                |      5      |             |              |               |              |
 | Baza podataka                    |            |                |             |             |              |       8       |              |
 | Dijagram razreda                 |            |                |             |             |              |       3       |              |
-| Dijagram stanja                  |            |                |             |             |     5         |               |              |
+| Dijagram stanja                  |            |                |             |             |      5       |               |              |
 | Dijagram aktivnosti              |            |                |             |             |              |               |              |
 | Dijagram komponenti              |            |                |             |             |              |               |              |
-| Korištene tehnologije i alati    |     1      |       5        |      4      |      5      |      5       |               |              |
-| Ispitivanje programskog rješenja |            |       3        |      3      |     16      |      25       |               |              |
+| Korištene tehnologije i alati    |     1      |       5        |      4      |      6      |      5       |               |              |
+| Ispitivanje programskog rješenja |            |       3        |      3      |     18      |     25       |               |              |
 | Dijagram razmještaja             |            |                |             |             |              |               |              |
-| Upute za puštanje u pogon        |            |                |             |      1      |              |               |              |
+| Upute za puštanje u pogon        |            |                |             |      2      |              |               |              |
 | Dnevnik sastajanja               |     2      |                |             |      2      |              |               |              |
 | Zaključak i budući rad           |     2      |                |             |             |              |               |              |
 | Popis literature                 |            |                |             |      1      |              |               |              |
 | Izrada početne stranice          |     6      |       3        |             |             |              |               |              |
 | Izrada baze podataka             |            |                |             |      2      |              |       8       |              |
-| Spajanje s bazom podataka        |            |                |      3      |      2      |      10       |       5       |              |
-| Backend                          |            |                |     15      |     82      |      100      |               |              |
+| Spajanje s bazom podataka        |            |                |      3      |      2      |     10       |       5       |              |
+| Backend                          |            |                |     15      |     86      |     100      |               |              |
 | Frontend                         |     15     |       10       |             |      2      |              |               |              |
 
 # Dijagram pregleda promjena 
