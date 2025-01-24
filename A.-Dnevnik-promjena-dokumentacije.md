@@ -29,8 +29,9 @@
 | 1.7  | Upute za puštanje u pogon                    | Ivan Dujmić, Ivan Džanija, Matija Kukić, Fran Galić | 24.1.2025.  | Završeno   |
 | 1.8  | Zaključak i budući rad                                                | Fran Galić                 | 24.1.2025.  | Završeno   |
 | 1.9  | Ključni izazovi i rješenja                                            | Fran Galić                 | 24.1.2025.  | Završeno   |
-| 1.10 | Arhitektura komponenata i razmještaja                                 | Ivan Dujmić, Vilim Hrupelj | 24.1.2025.  | Završeno   |
-| 1.11 | Ažuriranje dijagrama i opisa baze podataka                            | Vilim Hrupelj              | 24.1.2025.  | Završeno   |
-| 1.12 | Ažuriranje dijagrama razreda                                          | Karlo Brzak                | 24.1.2025.  | Završeno   |
-| 1.13 | Dijagram aktivnosti                                                   | Karlo Brzak                | 24.1.2025.  | Završeno   |
-| 1.14 | Dijagram pregleda promjena                                            | Ivan Dujmić                | 24.1.2025.  | Završeno   |
+| 1.10 | Poboljšanje ispitivanja programskog rješenja                          | Matija Kukić               | 24.1.2025.  | Završeno   |
+| 1.11 | Arhitektura komponenata i razmještaja                                 | Ivan Dujmić, Vilim Hrupelj | 24.1.2025.  | Završeno   |
+| 1.12 | Ažuriranje dijagrama i opisa baze podataka                            | Vilim Hrupelj              | 24.1.2025.  | Završeno   |
+| 1.13 | Ažuriranje dijagrama razreda                                          | Karlo Brzak                | 24.1.2025.  | Završeno   |
+| 1.14 | Dijagram aktivnosti                                                   | Karlo Brzak                | 24.1.2025.  | Završeno   |
+| 1.15 | Dijagram pregleda promjena                                            | Ivan Dujmić                | 24.1.2025.  | Završeno   |
