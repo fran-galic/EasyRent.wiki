@@ -308,7 +308,7 @@ _**Kontinuirano osvježavanje**_
 | Izrada baze podataka             |            |                |             |      2      |              |       8       |      3       |
 | Spajanje s bazom podataka        |            |                |      5      |      2      |      10      |       5       |              |
 | Backend                          |            |                |     70      |     90      |     100      |               |      70      |
-| Frontend                         |    120     |       10       |             |      2      |              |      35       |              |
+| Frontend                         |    120     |       10       |             |      2      |              |      42       |              |
 
 # Dijagrami pregleda promjena
 
