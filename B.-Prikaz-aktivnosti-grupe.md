@@ -294,7 +294,7 @@ _**Kontinuirano osvježavanje**_
 | Arhitektura i dizajn sustava     |     8      |       6        |      1      |     28      |              |               |              |
 | Baza podataka                    |            |                |             |     20      |              |               |      3       |
 | Dijagram razreda                 |            |                |      5      |             |              |               |              |
-| Baza podataka                    |            |                |             |             |              |       8       |              |
+| Baza podataka                    |            |                |             |             |              |       11      |              |
 | Dijagram razreda                 |            |                |             |             |              |       3       |              |
 | Dijagram stanja                  |            |                |             |             |      5       |               |              |
 | Dijagram aktivnosti              |            |                |             |             |              |               |              |
@@ -310,7 +310,7 @@ _**Kontinuirano osvježavanje**_
 | Izrada baze podataka             |            |                |             |      2      |              |       8       |      3       |
 | Spajanje s bazom podataka        |            |                |      3      |      2      |      10      |       5       |              |
 | Backend                          |            |                |     15      |     90      |     100      |               |      70      |
-| Frontend                         |    120     |       10       |             |      2      |              |               |              |
+| Frontend                         |    120     |       10       |             |      2      |              |       30      |              |
 
 # Dijagram pregleda promjena
 
