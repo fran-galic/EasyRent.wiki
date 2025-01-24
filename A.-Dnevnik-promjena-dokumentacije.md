@@ -22,7 +22,7 @@
 | 0.11 | Dodana arhitektura sustava                                            | Ivan Dujmić                | 15.11.2024. | Završeno   |
 | 1.1  | Dijagram stanja                                                       | Ivan Džanija               | 21.1.2025.  | Završeno   |
 | 1.2  | Tehnologije za implementaciju aplikacije                              | Ivan Džanija               | 22.1.2025.  | Nedovršeno |
-| 1.3  | Ispitivanje programskog rješenja                                      | Matija Kukić               | 23.1.2025   | Završeno   |
+| 1.3  | Ispitivanje programskog rješenja                                      | Matija Kukić               | 23.1.2025   | Nedovršeno |
 | 1.4  | Promjena strukture dokumentacije za drugu reviziju                    | Ivan Dujmić                | 23.1.2025.  | Završeno   |
 | 1.5  | Ažuriranje informacija dokumentacije za drugu reviziju                | Ivan Dujmić                | 23.1.2025.  | Završeno   |
 | 1.6  | Detaljniji opis tehnologija za implementaciju aplikacije              | Ivan Dujmić                | 23.1.2025.  | Završeno   |
