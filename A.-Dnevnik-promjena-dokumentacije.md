@@ -27,10 +27,10 @@
 | 1.5  | Ažuriranje informacija dokumentacije za drugu reviziju                | Ivan Dujmić                | 23.1.2025.  | Završeno   |
 | 1.6  | Detaljniji opis tehnologija za implementaciju aplikacije              | Ivan Dujmić                | 23.1.2025.  | Završeno   |
 | 1.7  | Upute za puštanje u pogon                    | Ivan Dujmić, Ivan Džanija, Matija Kukić, Fran Galić | 24.1.2025.  | Završeno   |
-| 1.8  | Zaključak i budući rad                                                | Ivan Dujmić, Fran Galić    | 24.1.2025.  | Završeno   |
-| 1.9  | Arhitektura komponenata i razmještaja                                 | Ivan Dujmić, Vilim Hrupelj | 24.1.2025.  | Završeno   |
-| 1.10 | Ažuriranje dijagrama i opisa baze podataka                            | Vilim Hrupelj              | 24.1.2025.  | Završeno   |
-| 1.11 | Ažuriranje dijagrama razreda                                          | Karlo Brzak                | 24.1.2025.  | Završeno   |
-| 1.12 | Dijagram aktivnosti                                                   | Karlo Brzak                | 24.1.2025.  | Završeno   |
-| 1.13 | Ključni izazovi i rješenja                                            | Ivan Dujmić, Fran Galić    | 24.1.2025.  | Završeno   |
+| 1.8  | Zaključak i budući rad                                                | Fran Galić                 | 24.1.2025.  | Završeno   |
+| 1.9  | Ključni izazovi i rješenja                                            | Fran Galić                 | 24.1.2025.  | Završeno   |
+| 1.10 | Arhitektura komponenata i razmještaja                                 | Ivan Dujmić, Vilim Hrupelj | 24.1.2025.  | Završeno   |
+| 1.11 | Ažuriranje dijagrama i opisa baze podataka                            | Vilim Hrupelj              | 24.1.2025.  | Završeno   |
+| 1.12 | Ažuriranje dijagrama razreda                                          | Karlo Brzak                | 24.1.2025.  | Završeno   |
+| 1.13 | Dijagram aktivnosti                                                   | Karlo Brzak                | 24.1.2025.  | Završeno   |
 | 1.14 | Dijagram pregleda promjena                                            | Ivan Dujmić                | 24.1.2025.  | Završeno   |
