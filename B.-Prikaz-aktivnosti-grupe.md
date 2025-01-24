@@ -292,24 +292,24 @@ _**Kontinuirano osvježavanje**_
 | Sekvencijski dijagrami           |            |                |      5      |             |              |               |      2       |
 | Opis ostalih zahtjeva            |            |                |             |             |              |               |              |
 | Arhitektura i dizajn sustava     |     8      |       6        |      1      |     28      |              |               |              |
-| Baza podataka                    |            |                |             |     20      |              |               |              |
+| Baza podataka                    |            |                |             |     20      |              |               |      3       |
 | Dijagram razreda                 |            |                |      5      |             |              |               |              |
 | Baza podataka                    |            |                |             |             |              |       8       |              |
 | Dijagram razreda                 |            |                |             |             |              |       3       |              |
 | Dijagram stanja                  |            |                |             |             |      5       |               |              |
 | Dijagram aktivnosti              |            |                |             |             |              |               |              |
 | Dijagram komponenti              |            |                |             |      3      |              |               |              |
-| Korištene tehnologije i alati    |     1      |       5        |      4      |      6      |      5       |               |              |
-| Ispitivanje programskog rješenja |            |       3        |      3      |     20      |      25      |               |              |
+| Korištene tehnologije i alati    |     1      |       5        |      4      |      6      |      5       |               |      3       |
+| Ispitivanje programskog rješenja |            |       3        |      3      |     20      |      25      |               |      10      |
 | Dijagram razmještaja             |            |                |             |      1      |              |               |              |
-| Upute za puštanje u pogon        |            |                |             |      2      |              |               |              |
+| Upute za puštanje u pogon        |            |                |             |      2      |              |               |      1       |
 | Dnevnik sastajanja               |     2      |                |             |      2      |              |               |              |
 | Zaključak i budući rad           |     2      |                |             |             |              |               |              |
 | Popis literature                 |            |                |             |      1      |              |               |              |
 | Izrada početne stranice          |     6      |       3        |             |             |              |               |              |
-| Izrada baze podataka             |            |                |             |      2      |              |       8       |              |
+| Izrada baze podataka             |            |                |             |      2      |              |       8       |      3       |
 | Spajanje s bazom podataka        |            |                |      3      |      2      |      10      |       5       |              |
-| Backend                          |            |                |     15      |     90      |     100      |               |              |
+| Backend                          |            |                |     15      |     90      |     100      |               |      70      |
 | Frontend                         |    120     |       10       |             |      2      |              |               |              |
 
 # Dijagram pregleda promjena
