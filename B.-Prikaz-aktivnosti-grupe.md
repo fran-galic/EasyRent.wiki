@@ -298,7 +298,7 @@ _**Kontinuirano osvježavanje**_
 | Dijagram razreda                 |            |                |             |             |              |       3       |              |
 | Dijagram stanja                  |            |                |             |             |      5       |               |              |
 | Dijagram aktivnosti              |            |                |             |             |              |               |              |
-| Dijagram komponenti              |            |                |             |      3      |              |               |              |
+| Dijagram komponenti              |            |                |             |      3      |              |       3       |              |
 | Korištene tehnologije i alati    |     1      |       5        |      4      |      6      |      5       |               |      3       |
 | Ispitivanje programskog rješenja |            |       3        |      3      |     20      |      25      |               |      10      |
 | Dijagram razmještaja             |            |                |             |      1      |              |               |              |
@@ -310,7 +310,7 @@ _**Kontinuirano osvježavanje**_
 | Izrada baze podataka             |            |                |             |      2      |              |       8       |      3       |
 | Spajanje s bazom podataka        |            |                |      3      |      2      |      10      |       5       |              |
 | Backend                          |            |                |     15      |     90      |     100      |               |      70      |
-| Frontend                         |    120     |       10       |             |      2      |              |       30      |              |
+| Frontend                         |    120     |       10       |             |      2      |              |       35      |              |
 
 # Dijagram pregleda promjena
 
