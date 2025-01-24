@@ -36,3 +36,4 @@
 | 1.14 | Dijagram aktivnosti                                                   | Karlo Brzak                | 24.1.2025.  | Završeno   |
 | 1.15 | Dijagram pregleda promjena                                            | Ivan Dujmić                | 24.1.2025.  | Završeno   |
 | 1.16 | Ispitivanje sustava                                                   | Matija Kukić               | 24.1.2025.  | Završeno   |
+| 1.17 | Ažuriranje sekvencijskog dijagrama                                    | Karlo Brzak                | 24.1.2025.  | Završeno   |
