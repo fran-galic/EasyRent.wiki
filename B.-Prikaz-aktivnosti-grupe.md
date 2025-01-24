@@ -314,35 +314,19 @@ _**Kontinuirano osvježavanje**_
 
 U nastavku su prikazani dijagrami preuzeti iz GitHub Contributors stranice.
 
-## Commits Over Time
-
 ![Commits Over Time](docs/images/Commits%20over%20time.png)
-
-## Ivan-Dujmic's Commits
 
 ![Ivan-Dujmic's Commits](docs/images/Ivan-Dujmic's%20Commits.png)
 
-## IvanDzanija's Commits
-
 ![IvanDzanija's Commits](docs/images/IvanDzanija's%20Commits.png)
-
-## fran-galic's Commits
 
 ![fran-galic's Commits](docs/images/fran-galic's%20Commits.png)
 
-## jakov-bilo's Commits
-
 ![jakov-bilo's Commits](docs/images/jakov-bilo's%20Commits.png)
-
-## karlo-brzak-fer's Commits
 
 ![karlo-brzak-fer's Commits](docs/images/karlo-brzak-fer's%20Commits.png)
 
-## Matija-Kukic's Commits
-
 ![Matija-Kukic's Commits](docs/images/Matija-Kukic's%20Commits.png)
-
-## vilim-hrupelj's Commits
 
 ![vilim-hrupelj's Commits](docs/images/vilim-hrupelj's%20Commits.png)
 
