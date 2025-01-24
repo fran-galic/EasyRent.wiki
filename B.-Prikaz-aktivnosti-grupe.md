@@ -292,8 +292,8 @@ _**Kontinuirano osvježavanje**_
 | Sekvencijski dijagrami           |            |                |      5      |             |              |               |      2       |
 | Opis ostalih zahtjeva            |            |                |             |             |              |               |              |
 | Arhitektura i dizajn sustava     |     8      |       6        |      1      |     28      |              |               |              |
-| Baza podataka                    |            |                |             |     20      |              |     11        |      3       |
-| Dijagram razreda                 |            |                |      5      |             |              |      3        |              |
+| Baza podataka                    |            |                |             |     20      |              |      11       |      3       |
+| Dijagram razreda                 |            |                |      5      |             |              |       3       |              |
 | Dijagram stanja                  |            |                |             |             |      5       |               |              |
 | Dijagram aktivnosti              |            |                |      2      |             |              |               |              |
 | Dijagram komponenti              |            |                |             |      3      |              |       3       |              |
@@ -308,14 +308,43 @@ _**Kontinuirano osvježavanje**_
 | Izrada baze podataka             |            |                |             |      2      |              |       8       |      3       |
 | Spajanje s bazom podataka        |            |                |      5      |      2      |      10      |       5       |              |
 | Backend                          |            |                |     70      |     90      |     100      |               |      70      |
-| Frontend                         |    120     |       10       |             |      2      |              |       35      |              |
+| Frontend                         |    120     |       10       |             |      2      |              |      35       |              |
 
-# Dijagram pregleda promjena
+# Dijagrami pregleda promjena
 
-Prenijeti dijagram pregleda promjena nad datotekama projekta. Potrebno je na kraju
-projekta generirane grafove s githuba prenijeti u ovo poglavlje dokumentacije. Dijagrami
-za vlastiti projekt se mogu preuzeti s github.com stranice, u izborniku Repository, pritiskom
-na stavku Contributors.
+U nastavku su prikazani dijagrami preuzeti iz GitHub Contributors stranice.
+
+## Commits Over Time
+
+![Commits Over Time](docs/images/Commits%20over%20time.png)
+
+## Ivan-Dujmic's Commits
+
+![Ivan-Dujmic's Commits](docs/images/Ivan-Dujmic's%20Commits.png)
+
+## IvanDzanija's Commits
+
+![IvanDzanija's Commits](docs/images/IvanDzanija's%20Commits.png)
+
+## fran-galic's Commits
+
+![fran-galic's Commits](docs/images/fran-galic's%20Commits.png)
+
+## jakov-bilo's Commits
+
+![jakov-bilo's Commits](docs/images/jakov-bilo's%20Commits.png)
+
+## karlo-brzak-fer's Commits
+
+![karlo-brzak-fer's Commits](docs/images/karlo-brzak-fer's%20Commits.png)
+
+## Matija-Kukic's Commits
+
+![Matija-Kukic's Commits](docs/images/Matija-Kukic's%20Commits.png)
+
+## vilim-hrupelj's Commits
+
+![vilim-hrupelj's Commits](docs/images/vilim-hrupelj's%20Commits.png)
 
 # Ključni izazovi i rješenja
 
