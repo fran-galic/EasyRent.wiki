@@ -295,7 +295,7 @@ _**Kontinuirano osvježavanje**_
 | Baza podataka                    |            |                |             |     20      |              |     11        |      3       |
 | Dijagram razreda                 |            |                |      5      |             |              |      3        |              |
 | Dijagram stanja                  |            |                |             |             |      5       |               |              |
-| Dijagram aktivnosti              |            |                |             |             |              |               |              |
+| Dijagram aktivnosti              |            |                |      2      |             |              |               |              |
 | Dijagram komponenti              |            |                |             |      3      |              |       3       |              |
 | Korištene tehnologije i alati    |     1      |       5        |      4      |      6      |      5       |               |      3       |
 | Ispitivanje programskog rješenja |            |       3        |      5      |     20      |      25      |               |      10      |
