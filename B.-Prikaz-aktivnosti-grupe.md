@@ -284,7 +284,7 @@ _**Kontinuirano osvježavanje**_
 
 | Aktivnost                        | Fran Galić | Jakov Biloglav | Karlo Brzak | Ivan Dujmić | Ivan Džanija | Vilim Hrupelj | Matija Kukić |
 | -------------------------------- | :--------: | :------------: | :---------: | :---------: | :----------: | :-----------: | :----------: |
-| Upravljanje projektom            |     20     |                |             |      3      |              |               |              |
+| Upravljanje projektom            |     20     |                |             |      4      |              |               |              |
 | Opis projektnog zadatka          |     4      |                |             |             |              |               |      5       |
 | Funkcionalni zahtjevi            |     2      |                |             |             |              |               |      8       |
 | Opis pojedinih obrazaca          |            |                |     0.5     |             |              |               |      10      |
@@ -298,10 +298,10 @@ _**Kontinuirano osvježavanje**_
 | Dijagram razreda                 |            |                |             |             |              |       3       |              |
 | Dijagram stanja                  |            |                |             |             |      5       |               |              |
 | Dijagram aktivnosti              |            |                |             |             |              |               |              |
-| Dijagram komponenti              |            |                |             |             |              |               |              |
+| Dijagram komponenti              |            |                |             |      3      |              |               |              |
 | Korištene tehnologije i alati    |     1      |       5        |      4      |      6      |      5       |               |              |
-| Ispitivanje programskog rješenja |            |       3        |      3      |     18      |      25      |               |              |
-| Dijagram razmještaja             |            |                |             |             |              |               |              |
+| Ispitivanje programskog rješenja |            |       3        |      3      |     20      |      25      |               |              |
+| Dijagram razmještaja             |            |                |             |      1      |              |               |              |
 | Upute za puštanje u pogon        |            |                |             |      2      |              |               |              |
 | Dnevnik sastajanja               |     2      |                |             |      2      |              |               |              |
 | Zaključak i budući rad           |     2      |                |             |             |              |               |              |
@@ -309,7 +309,7 @@ _**Kontinuirano osvježavanje**_
 | Izrada početne stranice          |     6      |       3        |             |             |              |               |              |
 | Izrada baze podataka             |            |                |             |      2      |              |       8       |              |
 | Spajanje s bazom podataka        |            |                |      3      |      2      |      10      |       5       |              |
-| Backend                          |            |                |     15      |     86      |     100      |               |              |
+| Backend                          |            |                |     15      |     90      |     100      |               |              |
 | Frontend                         |    120     |       10       |             |      2      |              |               |              |
 
 # Dijagram pregleda promjena
