@@ -300,7 +300,7 @@ _**Kontinuirano osvježavanje**_
 | Dijagram aktivnosti              |            |                |             |             |              |               |              |
 | Dijagram komponenti              |            |                |             |             |              |               |              |
 | Korištene tehnologije i alati    |     1      |       5        |      4      |      6      |      5       |               |              |
-| Ispitivanje programskog rješenja |            |       3        |      3      |     18      |     25       |               |              |
+| Ispitivanje programskog rješenja |            |       3        |      3      |     18      |      25      |               |              |
 | Dijagram razmještaja             |            |                |             |             |              |               |              |
 | Upute za puštanje u pogon        |            |                |             |      2      |              |               |              |
 | Dnevnik sastajanja               |     2      |                |             |      2      |              |               |              |
@@ -308,19 +308,54 @@ _**Kontinuirano osvježavanje**_
 | Popis literature                 |            |                |             |      1      |              |               |              |
 | Izrada početne stranice          |     6      |       3        |             |             |              |               |              |
 | Izrada baze podataka             |            |                |             |      2      |              |       8       |              |
-| Spajanje s bazom podataka        |            |                |      3      |      2      |     10       |       5       |              |
+| Spajanje s bazom podataka        |            |                |      3      |      2      |      10      |       5       |              |
 | Backend                          |            |                |     15      |     86      |     100      |               |              |
-| Frontend                         |     15     |       10       |             |      2      |              |               |              |
+| Frontend                         |    120     |       10       |             |      2      |              |               |              |
 
-# Dijagram pregleda promjena 
+# Dijagram pregleda promjena
 
 Prenijeti dijagram pregleda promjena nad datotekama projekta. Potrebno je na kraju
 projekta generirane grafove s githuba prenijeti u ovo poglavlje dokumentacije. Dijagrami
 za vlastiti projekt se mogu preuzeti s github.com stranice, u izborniku Repository, pritiskom
 na stavku Contributors.
 
-# Kjučni izazovi i rješenja
+# Ključni izazovi i rješenja
 
-* Zaključno
-* Opis izazova: Glavni izazovi tijekom projekta (npr. kašnjenje u razvoju, tehnički problemi).
-* Rješenja: Način na koji su izazovi riješeni, kao i naučene lekcije koje su doprinijele napretku tima.
+## Zaključno
+
+Tijekom izrade projekta, tim se suočio s nizom izazova koji su utjecali na dinamiku razvoja i organizaciju rada. Unatoč poteškoćama, kroz zajednički trud i prilagodbu strategija, projekt je uspješno doveden do završne faze.
+
+### Opis izazova
+
+Glavni izazovi koji su prepoznati tijekom rada na projektu uključuju:
+
+- **Kašnjenje u razvoju** – Nedostatak iskustva u radu s novim tehnologijama poput **React-a, Next.js-a** i **Django-a** rezultirao je sporijim napretkom. Paralelno izvođenje drugih akademskih obaveza također je otežalo usredotočenost isključivo na ovaj projekt.
+- **Tehnički problemi** – Tim se susreo s poteškoćama prilikom povezivanja frontend-a i backend-a, konfiguracije cloud deploymenta te integracije vanjskih servisa kao što su **Google Maps API** i **Stripe** sustav plaćanja.
+- **Timska organizacija** – Koordinacija rada i jasno definiranje zadataka predstavljali su izazov, pri čemu je bilo potrebno uskladiti rad svih članova kako bi se izbjegli konflikti u radu na različitim dijelovima sustava.
+- **Dokumentacija** – Osiguravanje kvalitetne i jasne dokumentacije bilo je ključno za razumijevanje projekta, kako unutar tima, tako i za buduće sudionike projekta.
+- **Motivacija tima** – Održavanje radne discipline i timskog duha bilo je ključno, ali zahtjevno u periodima kada su se pojavili problemi ili nepredviđene poteškoće.
+
+### Rješenja i naučene lekcije
+
+Kako bi se prevladali ovi izazovi, primijenjena su sljedeća rješenja:
+
+- **Jasno definiranje plana rada** – Kao voditelj tima, preuzeo sam odgovornost za postavljanje jasne vizije i smjera razvoja kako bi svaki član imao jasan uvid u konačni cilj projekta.
+- **Redovita komunikacija i nadzor** – Uspostavljeni su redoviti sastanci i praćenje napretka kroz česte provjere statusa zadataka, što je omogućilo pravovremeno prepoznavanje problema i njihovo rješavanje.
+- **Tehnička rješenja** – Problemi s deploymentom riješeni su korištenjem **Vercel-a** za frontend i **Render-a** za backend. Izazovi vezani uz integraciju vanjskih servisa riješeni su proučavanjem službene dokumentacije i testiranjem.
+- **Bolja raspodjela zadataka** – Iako je bilo prostora za poboljšanja u upravljanju zadacima, zadaci su s vremenom bolje usklađeni prema znanjima i vještinama pojedinih članova.
+- **Timski duh i motivacija** – Kao voditelj projekta, shvatio sam da je jedan od ključnih zadataka motivirati tim i stvoriti radnu atmosferu u kojoj će se svi osjećati uključeno i imati jasnu sliku o svojoj ulozi u projektu.
+- **Kvalitetniji kod** – Iako nije bilo dovoljno vremena za optimizaciju u potpunosti, nastojalo se održati modularnost i čitljivost koda kako bi bio što jednostavniji za buduće nadogradnje.
+
+### Zaključak
+
+Projekt je omogućio stjecanje novih znanja i iskustava, kako tehničkih tako i organizacijskih. Tim je kroz rad usvojio važnost dobre komunikacije, jasnog definiranja ciljeva i pravovremenog rješavanja problema.
+
+Ukoliko bi se projekt razvijao za stvarnu industrijsku upotrebu, bilo bi potrebno:
+
+- Optimizirati performanse i sigurnost aplikacije,
+- Poboljšati modularnost i fleksibilnost koda,
+- Razraditi naprednije funkcionalnosti koje bi aplikaciju učinile konkurentnijom na tržištu.
+
+Funkcionalnost koja nije implementirana u aplikaciji je **sustav komunikacije između korisnika i kompanija (chat)**, koji zbog vremenskih ograničenja nije bio moguće realizirati.
+
+Kao voditelj projekta, smatram da smo ostvarili zadane ciljeve u skladu s fakultetskim zahtjevima te da je tim pokazao iznimnu sposobnost u prilagodbi i učenju. Iako bi daljnji razvoj projekta zahtijevao dodatne resurse i angažman, trenutni rezultat predstavlja solidnu osnovu za buduće nadogradnje. Timski rad i međusobna podrška pokazali su se ključnima za uspješan završetak projekta.
