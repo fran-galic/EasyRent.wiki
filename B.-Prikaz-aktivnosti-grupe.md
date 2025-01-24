@@ -329,7 +329,7 @@ Tijekom izrade projekta, tim se suočio s nizom izazova koji su utjecali na dina
 
 Glavni izazovi koji su prepoznati tijekom rada na projektu uključuju:
 
-- **Kašnjenje u razvoju** – Nedostatak iskustva u radu s novim tehnologijama poput **Reacta, Next.jsa** i **Djangoa** rezultirao je sporijim napretkom. Paralelno izvođenje drugih akademskih obaveza također je otežalo usredotočenost isključivo na ovaj projekt.
+- **Kašnjenje u razvoju** – Nedostatak iskustva u radu s novim tehnologijama poput **Reacta, Next.jsa** i **Djangoa** rezultirao je sporijim napretkom. Paralelno izvođenje drugih akademskih obaveza također je otežalo usredotočenost isključivo na ovaj projekt. Broj svojstava koji smo si odredili je bio prevelik za količinu vremena i veličinu tima.
 - **Tehnički problemi** – Tim se susreo s poteškoćama prilikom povezivanja frontenda i backenda, konfiguracije cloud deploymenta te integracije vanjskih servisa kao što su **Google Maps API** i **Stripe** sustav plaćanja.
 - **Timska organizacija** – Koordinacija rada i jasno definiranje zadataka predstavljali su izazov, pri čemu je bilo potrebno uskladiti rad svih članova kako bi se izbjegli konflikti u radu na različitim dijelovima sustava.
 - **Dokumentacija** – Osiguravanje kvalitetne i jasne dokumentacije bilo je ključno za razumijevanje projekta, kako unutar tima, tako i za buduće sudionike projekta.
@@ -345,6 +345,7 @@ Kako bi se prevladali ovi izazovi, primijenjena su sljedeća rješenja:
 - **Bolja raspodjela zadataka** – Iako je bilo prostora za poboljšanja u upravljanju zadacima, zadaci su s vremenom bolje usklađeni prema znanjima i vještinama pojedinih članova.
 - **Timski duh i motivacija** – Kao voditelj projekta, shvatio sam da je jedan od ključnih zadataka motivirati tim i stvoriti radnu atmosferu u kojoj će se svi osjećati uključeno i imati jasnu sliku o svojoj ulozi u projektu.
 - **Kvalitetniji kod** – Iako nije bilo dovoljno vremena za optimizaciju u potpunosti, nastojalo se održati modularnost i čitljivost koda kako bi bio što jednostavniji za buduće nadogradnje.
+- **Određivanje zadatka** - Bolje odrediti očekivana svojstva projekta prema predviđenom vremenu i prethodnim znanjima tima.
 
 ### Zaključak
 
