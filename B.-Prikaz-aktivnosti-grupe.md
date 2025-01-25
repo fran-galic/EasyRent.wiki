@@ -284,7 +284,7 @@ _**Kontinuirano osvježavanje**_
 
 | Aktivnost                        | Fran Galić | Jakov Biloglav | Karlo Brzak | Ivan Dujmić | Ivan Džanija | Vilim Hrupelj | Matija Kukić |
 | -------------------------------- | :--------: | :------------: | :---------: | :---------: | :----------: | :-----------: | :----------: |
-| Upravljanje projektom            |     20     |                |             |      4      |              |               |              |
+| Upravljanje projektom            |     20     |                |             |      5      |              |               |              |
 | Opis projektnog zadatka          |     4      |                |             |             |              |               |      5       |
 | Funkcionalni zahtjevi            |     2      |                |             |             |              |               |      8       |
 | Opis pojedinih obrazaca          |            |                |     0.5     |             |              |               |      10      |
@@ -307,8 +307,8 @@ _**Kontinuirano osvježavanje**_
 | Izrada početne stranice          |     6      |       3        |             |             |              |               |              |
 | Izrada baze podataka             |            |                |             |      2      |              |       8       |      3       |
 | Spajanje s bazom podataka        |            |                |      5      |      2      |      10      |       5       |              |
-| Backend                          |            |                |     70      |     90      |     100      |               |      70      |
-| Frontend                         |    120     |      110       |             |      2      |              |      42       |              |
+| Backend                          |            |                |     70      |     91      |     100      |               |      70      |
+| Frontend                         |    120     |      110       |             |      7      |              |      42       |              |
 
 # Dijagrami pregleda promjena
 
